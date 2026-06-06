@@ -1,0 +1,10 @@
+{
+  "siteName": "My B",
+  "siteDescription": "思考、记录、分享。",
+  "heroTitle": "Hi, I'm a blogger.",
+  "heroSubtitle": "思考、编码、记录。这里是我的一些想法和笔记。",
+  "aboutContent": "Hi，欢迎来到我的博客。\n\n我是一名开发者，热爱技术、设计和写作。这个博客是我记录思考和分享知识的地方。\n\n在这里你会看到关于前端开发、设计美学、生产效率和个人成长的文章。写作帮助我理清思路，也希望能为你带来一些启发。\n\n如果你有任何想法或建议，欢迎随时交流。",
+  "footerText": "<a href=\"baidu.com\">百度</a>",
+  "pageSize": 10,
+  "favicon": "https://awlx9sjgq3wqnk9u.public.blob.vercel-storage.com/Camera_XHS_16946815226021000g00824po075kfm02g5nprtlrg8l7oas8ao6o-EGonkdmRv2FiE1f43STJzp2NgB6aZV.jpg"
+}
